@@ -1,6 +1,4 @@
-# Paradis_Model Wiki Home
-
-Welcome to the Paradis_Model Wiki!  
+Welcome to the PARADIS model Wiki!  
 
 This space documents the project development, ongoing initiatives, research avenues, and ways for contributors to join or start new efforts.
 
