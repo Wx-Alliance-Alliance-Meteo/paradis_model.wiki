@@ -76,3 +76,6 @@ checkpoint_path=PATH/TO/CHECKPOINT
     training.dataset.end_date=2021-01-02 \
     init.checkpoint_path=${checkpoint_path} 
 ```
+
+#### Visualizing Results & Post-Processing
+A notebook with detailed steps on computing root-mean-square error (RSME) is available in the `scripts` directory.
